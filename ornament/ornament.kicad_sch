@@ -4575,7 +4575,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "CD4017:N16"
 			(at 125.73 66.04 0)
 			(hide yes)
 			(show_name no)
