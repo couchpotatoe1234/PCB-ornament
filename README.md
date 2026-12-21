@@ -17,4 +17,5 @@ the PCB was designed in kicad and uses som cool ics to make the leds blink
 |1x2 female connector | ~$0.25       | 1   |
 |1uF capacitor THT    |~$0.10        | 1   |
 |0.1uF capacitor disk |~$0.30        | 1   |
+|pcb                  |~$4.00        | 1   |
 
